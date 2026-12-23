@@ -31,3 +31,8 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+
+# Node / Frontend build outputs
+frontend/node_modules/
+frontend/dist/
+
