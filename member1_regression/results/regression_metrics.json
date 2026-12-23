@@ -1,0 +1,111 @@
+{
+  "member": "Member 1 - Academic Outcome Prediction (Regression)",
+  "target": "Curricular units 2nd sem (grade)",
+  "feature_count": 30,
+  "train_samples": 3539,
+  "test_samples": 885,
+  "selection_criterion": "Lowest Test RMSE (tie-broken by highest Test R2)",
+  "selected_model": "Ridge Regression",
+  "best_metrics": {
+    "Model": "Ridge Regression",
+    "CV_RMSE_Mean": 2.6131,
+    "CV_R2_Mean": 0.746,
+    "Test_MAE": 1.5645,
+    "Test_RMSE": 2.6403,
+    "Test_R2": 0.7425
+  },
+  "model_comparison": [
+    {
+      "Model": "Ridge Regression",
+      "CV_RMSE_Mean": 2.6131,
+      "CV_R2_Mean": 0.746,
+      "Test_MAE": 1.5645,
+      "Test_RMSE": 2.6403,
+      "Test_R2": 0.7425
+    },
+    {
+      "Model": "Gradient Boosting Regressor",
+      "CV_RMSE_Mean": 2.4767,
+      "CV_R2_Mean": 0.7711,
+      "Test_MAE": 1.4244,
+      "Test_RMSE": 2.6622,
+      "Test_R2": 0.7382
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "CV_RMSE_Mean": 2.4611,
+      "CV_R2_Mean": 0.7737,
+      "Test_MAE": 1.3916,
+      "Test_RMSE": 2.6748,
+      "Test_R2": 0.7357
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "Curricular units 1st sem (approved)",
+      "importance": 2.5928498649386107
+    },
+    {
+      "feature": "Curricular units 1st sem (grade)",
+      "importance": 2.470074344438216
+    },
+    {
+      "feature": "Course_171",
+      "importance": 2.058966331414619
+    },
+    {
+      "feature": "Father's qualification_22",
+      "importance": 1.510683744926366
+    },
+    {
+      "feature": "Course_9119",
+      "importance": 1.288336961424751
+    },
+    {
+      "feature": "Nacionality_25",
+      "importance": 1.1191879738663981
+    },
+    {
+      "feature": "Mother's qualification_39",
+      "importance": 1.007793896334999
+    },
+    {
+      "feature": "Father's occupation_152",
+      "importance": 0.8860590819604994
+    },
+    {
+      "feature": "Previous qualification_4",
+      "importance": 0.8732585076051173
+    },
+    {
+      "feature": "Curricular units 1st sem (enrolled)",
+      "importance": 0.8008620142621378
+    },
+    {
+      "feature": "Father's qualification_39",
+      "importance": 0.7855051746740429
+    },
+    {
+      "feature": "Curricular units 1st sem (credited)",
+      "importance": 0.7812811015109632
+    }
+  ],
+  "eda_summary": {
+    "rows": 4424,
+    "columns": 37,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "target_column": "Curricular units 2nd sem (grade)",
+    "target_mean": 10.2302,
+    "target_std": 5.2108,
+    "target_min": 0.0,
+    "target_median": 12.2,
+    "target_max": 18.5714,
+    "target_zero_grade_count": 870,
+    "iqr_outlier_count": 877
+  },
+  "demo_prediction": {
+    "actual_grade": 10.0,
+    "predicted_grade": 1.46
+  }
+}
