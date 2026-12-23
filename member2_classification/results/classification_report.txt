@@ -1,0 +1,12 @@
+Selected Model: Logistic Regression
+Selection Criterion: Highest Dropout-class F1-score (tie-broken by Dropout Recall and Macro F1)
+
+              precision    recall  f1-score   support
+
+     Dropout     0.7823    0.6831    0.7293       284
+    Enrolled     0.3836    0.5597    0.4552       159
+    Graduate     0.8296    0.7602    0.7934       442
+
+    accuracy                         0.6994       885
+   macro avg     0.6652    0.6677    0.6593       885
+weighted avg     0.7343    0.6994    0.7121       885
