@@ -1,0 +1,154 @@
+{
+  "member": "Member 2 - Student Outcome Classification (Dropout Detection)",
+  "target": "Target",
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "feature_count": 30,
+  "train_samples": 3539,
+  "test_samples": 885,
+  "eda_imbalance": {
+    "total_samples": 4424,
+    "class_distribution": {
+      "Dropout": {
+        "count": 1421,
+        "percentage": 32.12
+      },
+      "Enrolled": {
+        "count": 794,
+        "percentage": 17.95
+      },
+      "Graduate": {
+        "count": 2209,
+        "percentage": 49.93
+      }
+    },
+    "imbalance_ratio_max_to_min": 2.78,
+    "imbalance_strategy": "class_weight='balanced' across all candidate classifiers"
+  },
+  "selection_criterion": "Highest Dropout-class F1-score (tie-broken by Dropout Recall and Macro F1)",
+  "selected_model": "Logistic Regression",
+  "best_metrics": {
+    "Model": "Logistic Regression",
+    "CV_Accuracy": 0.7234,
+    "CV_F1_Macro": 0.6798,
+    "Test_Accuracy": 0.6994,
+    "Precision_Macro": 0.6652,
+    "Recall_Macro": 0.6677,
+    "F1_Macro": 0.6593,
+    "F1_Weighted": 0.7121,
+    "Dropout_Precision": 0.7823,
+    "Dropout_Recall": 0.6831,
+    "Dropout_F1": 0.7293
+  },
+  "model_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "CV_Accuracy": 0.7234,
+      "CV_F1_Macro": 0.6798,
+      "Test_Accuracy": 0.6994,
+      "Precision_Macro": 0.6652,
+      "Recall_Macro": 0.6677,
+      "F1_Macro": 0.6593,
+      "F1_Weighted": 0.7121,
+      "Dropout_Precision": 0.7823,
+      "Dropout_Recall": 0.6831,
+      "Dropout_F1": 0.7293
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "CV_Accuracy": 0.7318,
+      "CV_F1_Macro": 0.6896,
+      "Test_Accuracy": 0.7175,
+      "Precision_Macro": 0.672,
+      "Recall_Macro": 0.6766,
+      "F1_Macro": 0.6713,
+      "F1_Weighted": 0.7244,
+      "Dropout_Precision": 0.7597,
+      "Dropout_Recall": 0.6901,
+      "Dropout_F1": 0.7232
+    },
+    {
+      "Model": "HistGradientBoosting Classifier",
+      "CV_Accuracy": 0.7412,
+      "CV_F1_Macro": 0.6902,
+      "Test_Accuracy": 0.7017,
+      "Precision_Macro": 0.6556,
+      "Recall_Macro": 0.6532,
+      "F1_Macro": 0.6508,
+      "F1_Weighted": 0.7099,
+      "Dropout_Precision": 0.7733,
+      "Dropout_Recall": 0.6725,
+      "Dropout_F1": 0.7194
+    }
+  ],
+  "confusion_matrix": [
+    [
+      194,
+      63,
+      27
+    ],
+    [
+      28,
+      89,
+      42
+    ],
+    [
+      26,
+      80,
+      336
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "classification_report": {
+    "Dropout": {
+      "precision": 0.782258064516129,
+      "recall": 0.6830985915492958,
+      "f1-score": 0.7293233082706767,
+      "support": 284.0
+    },
+    "Enrolled": {
+      "precision": 0.38362068965517243,
+      "recall": 0.559748427672956,
+      "f1-score": 0.45524296675191817,
+      "support": 159.0
+    },
+    "Graduate": {
+      "precision": 0.8296296296296296,
+      "recall": 0.7601809954751131,
+      "f1-score": 0.7933884297520661,
+      "support": 442.0
+    },
+    "accuracy": 0.6994350282485876,
+    "macro avg": {
+      "precision": 0.6651694612669771,
+      "recall": 0.6676760048991216,
+      "f1-score": 0.6593182349248871,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.73429748731531,
+      "recall": 0.6994350282485876,
+      "f1-score": 0.7120781211444523,
+      "support": 885.0
+    }
+  },
+  "demo_prediction": {
+    "actual_outcome": "Graduate",
+    "predicted_outcome": "Graduate",
+    "probabilities": {
+      "Dropout": 0.0579,
+      "Enrolled": 0.2968,
+      "Graduate": 0.6453
+    },
+    "confidence": 0.6453,
+    "risk_indicator": "Lower predicted dropout risk",
+    "risk_explanation": "Predicted probability is < 30%. Continue standard academic support."
+  }
+}

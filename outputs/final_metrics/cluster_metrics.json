@@ -1,0 +1,120 @@
+{
+  "member": "Member 3 - Student Profile Clustering (Unsupervised Learning)",
+  "features_used": [
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Age at enrollment",
+    "Tuition fees up to date",
+    "Scholarship holder",
+    "Debtor",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)"
+  ],
+  "total_students": 4424,
+  "selected_k": 3,
+  "best_silhouette_k_overall": 3,
+  "selected_k_silhouette_score": 0.326,
+  "pca_explained_variance_ratio": [
+    0.2575,
+    0.1674
+  ],
+  "selection_rationale": "Evaluated K=2..8; selected K=3 to represent 3 interpretable academic & engagement support tiers (Silhouette=0.3260), while reporting full K=2..8 results.",
+  "k_evaluations": [
+    {
+      "K": 2,
+      "Inertia": 40411.12,
+      "Silhouette_Score": 0.3197
+    },
+    {
+      "K": 3,
+      "Inertia": 35774.08,
+      "Silhouette_Score": 0.326
+    },
+    {
+      "K": 4,
+      "Inertia": 31793.68,
+      "Silhouette_Score": 0.2084
+    },
+    {
+      "K": 5,
+      "Inertia": 28268.55,
+      "Silhouette_Score": 0.2358
+    },
+    {
+      "K": 6,
+      "Inertia": 25963.1,
+      "Silhouette_Score": 0.2459
+    },
+    {
+      "K": 7,
+      "Inertia": 23739.03,
+      "Silhouette_Score": 0.2272
+    },
+    {
+      "K": 8,
+      "Inertia": 22168.38,
+      "Silhouette_Score": 0.2359
+    }
+  ],
+  "cluster_names": {
+    "1": "Strong Academic Engagement",
+    "0": "Moderate Academic Engagement",
+    "2": "Additional Academic Support Recommended"
+  },
+  "cluster_profiles": [
+    {
+      "Cluster": 0,
+      "Previous qualification (grade)": 131.465,
+      "Admission grade": 129.774,
+      "Age at enrollment": 29.238,
+      "Tuition fees up to date": 0.89,
+      "Scholarship holder": 0.11,
+      "Debtor": 0.156,
+      "Curricular units 1st sem (enrolled)": 13.181,
+      "Curricular units 1st sem (evaluations)": 16.933,
+      "Curricular units 1st sem (approved)": 11.574,
+      "Curricular units 1st sem (grade)": 12.609,
+      "Curricular units 1st sem (without evaluations)": 0.461,
+      "Student_Count": 282,
+      "Share_Percent": 6.37,
+      "Pattern_Label": "Moderate Academic Engagement"
+    },
+    {
+      "Cluster": 1,
+      "Previous qualification (grade)": 132.712,
+      "Admission grade": 126.773,
+      "Age at enrollment": 22.197,
+      "Tuition fees up to date": 0.922,
+      "Scholarship holder": 0.292,
+      "Debtor": 0.095,
+      "Curricular units 1st sem (enrolled)": 6.152,
+      "Curricular units 1st sem (evaluations)": 8.54,
+      "Curricular units 1st sem (approved)": 5.149,
+      "Curricular units 1st sem (grade)": 12.72,
+      "Curricular units 1st sem (without evaluations)": 0.087,
+      "Student_Count": 3403,
+      "Share_Percent": 76.92,
+      "Pattern_Label": "Strong Academic Engagement"
+    },
+    {
+      "Cluster": 2,
+      "Previous qualification (grade)": 132.596,
+      "Admission grade": 126.858,
+      "Age at enrollment": 25.905,
+      "Tuition fees up to date": 0.687,
+      "Scholarship holder": 0.1,
+      "Debtor": 0.184,
+      "Curricular units 1st sem (enrolled)": 4.18,
+      "Curricular units 1st sem (evaluations)": 3.893,
+      "Curricular units 1st sem (approved)": 0.05,
+      "Curricular units 1st sem (grade)": 0.317,
+      "Curricular units 1st sem (without evaluations)": 0.248,
+      "Student_Count": 739,
+      "Share_Percent": 16.7,
+      "Pattern_Label": "Additional Academic Support Recommended"
+    }
+  ]
+}
