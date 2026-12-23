@@ -37,14 +37,14 @@ export const ModelPerformance: React.FC = () => {
           Model Performance – Actual Evaluation Results
         </h2>
         <p className="text-sm text-slate-600">
-          Loaded directly from saved Member 1, Member 2, and Member 3 evaluation JSON artifacts.
+          Loaded directly from saved Regression, Classification, and Clustering evaluation artifacts.
         </p>
       </div>
 
-      {/* Member 1 Regression */}
+      {/* Student Performance Prediction (Regression) */}
       <div className="card space-y-4">
         <div>
-          <h3 className="font-bold text-navy-900">Member 1 – Regression Comparison</h3>
+          <h3 className="font-bold text-navy-900">Student Performance Prediction – Regression Comparison</h3>
           <p className="text-xs text-slate-500">
             Selected: <strong>{data.regression.selected_model}</strong> ({data.regression.selection_criterion})
           </p>
@@ -89,10 +89,10 @@ export const ModelPerformance: React.FC = () => {
         </div>
       </div>
 
-      {/* Member 2 Classification */}
+      {/* Student Dropout Risk Analysis (Classification) */}
       <div className="card space-y-4">
         <div>
-          <h3 className="font-bold text-navy-900">Member 2 – Classification Comparison & Confusion Matrix</h3>
+          <h3 className="font-bold text-navy-900">Student Dropout Risk Analysis – Classification Comparison &amp; Confusion Matrix</h3>
           <p className="text-xs text-slate-500">
             Selected: <strong>{data.classification.selected_model}</strong> ({data.classification.selection_criterion})
           </p>
@@ -167,11 +167,11 @@ export const ModelPerformance: React.FC = () => {
         </div>
       </div>
 
-      {/* Member 3 Clustering */}
+      {/* Student Segmentation & Clustering */}
       <div className="card space-y-4">
         <div>
           <h3 className="font-bold text-navy-900">
-            Member 3 – Clustering Evaluation (Selected K = {data.clustering.selected_k}, Silhouette = {data.clustering.silhouette_score})
+            Student Segmentation &amp; Clustering Evaluation (Selected K = {data.clustering.selected_k}, Silhouette = {data.clustering.silhouette_score})
           </h3>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

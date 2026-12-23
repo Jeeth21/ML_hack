@@ -27,9 +27,9 @@ export const Home: React.FC = () => {
           </p>
           <p className="text-slate-200 text-sm leading-relaxed">
             ShikshaSetu is an ethical, full-stack student support platform powered by
-            four-member machine learning pipelines (Regression, Early-Warning Dropout
-            Classification, and K-Means Student Clustering) built on the UCI Student
-            Dropout & Academic Success dataset.
+            four integrated machine learning and analytics modules (Student Performance Prediction,
+            Student Dropout Risk Analysis, Student Segmentation &amp; Clustering, and Interactive
+            Dashboard &amp; Student Support) built on the UCI Student Dropout &amp; Academic Success dataset.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <Link to="/dashboard" className="btn-primary">
@@ -65,25 +65,25 @@ export const Home: React.FC = () => {
           {
             to: "/regression",
             icon: TrendingUp,
-            title: "Academic Prediction",
-            desc: "Member 1 Ridge Regression pipeline estimating 2nd-semester grades.",
+            title: "Student Performance Prediction",
+            desc: "Ridge Regression pipeline estimating 2nd-semester academic grades.",
           },
           {
             to: "/classification",
             icon: ShieldAlert,
-            title: "Dropout Detection",
-            desc: "Member 2 balanced classifier providing early-warning risk indicators.",
+            title: "Student Dropout Risk Analysis",
+            desc: "Balanced early-warning classifier estimating outcome probabilities.",
           },
           {
             to: "/clustering",
             icon: Network,
-            title: "Student Clustering",
-            desc: "Member 3 K-Means & 3D PCA network revealing engagement patterns.",
+            title: "Student Segmentation & Clustering",
+            desc: "K-Means & 3D PCA network revealing student engagement patterns.",
           },
           {
             to: "/dashboard",
             icon: BarChart3,
-            title: "Institutional Analytics",
+            title: "Interactive Dashboard & Student Support",
             desc: "Live cohort metrics, model performance, and What-If Simulator.",
           },
         ].map(({ to, icon: Icon, title, desc }) => (

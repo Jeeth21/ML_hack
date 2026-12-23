@@ -1,8 +1,8 @@
-# Four-Member Technical Contributions
+# ShikshaSetu – Core Technical Modules
 
-| Member | Module Folder | Core Responsibility | Key Deliverable |
+| Module | Internal Folder | Core Responsibility | Key Deliverable |
 | :--- | :--- | :--- | :--- |
-| **Member 1** | `member1_regression/` | Regression & 2nd-sem grade prediction | `regression_model.pkl`, MAE/RMSE/R² comparison, actual-vs-predicted & importance plots |
-| **Member 2** | `member2_classification/` | Stratified 3-class dropout detection | `dropout_model.pkl`, class-balanced comparison, confusion matrix, Dropout recall & F1 |
-| **Member 3** | `member3_clustering/` | Unsupervised student pattern clustering | `clustering_model.pkl`, `scaler.pkl`, `pca_transformer.pkl`, Elbow & PCA charts |
-| **Member 4** | `member4_dashboard/` | Full-stack Streamlit integration & UI/UX | 9-view dashboard, What-If Simulator, Support Centre, 4 independent Member Labs |
+| **Student Performance Prediction** | `member1_regression/` | Regression & 2nd-sem grade prediction | `regression_model.pkl`, MAE/RMSE/R² comparison, actual-vs-predicted & importance plots |
+| **Student Dropout Risk Analysis** | `member2_classification/` | Stratified 3-class dropout detection | `dropout_model.pkl`, class-balanced comparison, confusion matrix, Dropout recall & F1 |
+| **Student Segmentation & Clustering** | `member3_clustering/` | Unsupervised student pattern clustering | `clustering_model.pkl`, `scaler.pkl`, `pca_transformer.pkl`, Elbow & PCA charts |
+| **Interactive Dashboard & Student Support** | `backend/`, `frontend/`, `member4_dashboard/` | Full-stack React + Three.js + FastAPI integration (plus legacy Streamlit) | 9-view dashboard, 3D scenes, What-If Simulator, Support Centre |

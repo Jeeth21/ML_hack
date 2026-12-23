@@ -19,9 +19,9 @@ shared/preprocessing.py & shared/config.py
                         ▼
         member4_dashboard/app.py (Loads saved .pkl & .json — NO retraining)
         ├── Home Dashboard
-        ├── Academic Prediction (Member 1)
-        ├── Dropout Detection (Member 2)
-        ├── Student Clustering (Member 3)
+        ├── Student Performance Prediction
+        ├── Student Dropout Risk Analysis
+        ├── Student Segmentation & Clustering
         ├── Student Support Centre
         ├── What-If Simulator
         ├── Model Performance

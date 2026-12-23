@@ -8,7 +8,7 @@ from shared.config import MEMBER1_RESULTS_DIR, MEMBER2_RESULTS_DIR, MEMBER3_RESU
 
 
 def render_model_performance_page(metrics: dict) -> None:
-    """Display actual saved evaluation metrics and charts from Members 1, 2, and 3."""
+    """Display actual saved evaluation metrics and charts from all analytical modules."""
     st.subheader("Model Performance – Actual Evaluation Results")
     st.caption("All tables and figures below are loaded directly from saved model evaluation outputs.")
 
@@ -17,7 +17,11 @@ def render_model_performance_page(metrics: dict) -> None:
     m3 = metrics["m3"]
 
     tab1, tab2, tab3 = st.tabs(
-        ["Member 1: Regression", "Member 2: Classification", "Member 3: Clustering"]
+        [
+            "Student Performance Prediction",
+            "Student Dropout Risk Analysis",
+            "Student Segmentation & Clustering",
+        ]
     )
 
     with tab1:

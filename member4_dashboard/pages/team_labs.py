@@ -14,25 +14,25 @@ from shared.config import (
 
 
 def render_team_labs_page(models: dict, metrics: dict) -> None:
-    """Render four independent Member Labs for hackathon judge demonstration."""
-    st.subheader("Team Technical Contributions – Independent Member Labs")
+    """Render four independent Technical Module Labs for hackathon judge demonstration."""
+    st.subheader("Core Technical Modules – Independent Module Labs")
     st.caption(
-        "Each member's independent module, evaluation artifacts, and execution instructions can be "
+        "Each technical module, its evaluation artifacts, and execution instructions can be "
         "demonstrated separately below."
     )
 
     lab1, lab2, lab3, lab4 = st.tabs(
         [
-            "Member 1 – Regression Lab",
-            "Member 2 – Classification Lab",
-            "Member 3 – Clustering Lab",
-            "Member 4 – Integration Lab",
+            "Student Performance Prediction",
+            "Student Dropout Risk Analysis",
+            "Student Segmentation & Clustering",
+            "Interactive Dashboard & Student Support",
         ]
     )
 
     with lab1:
         m1 = metrics["m1"]
-        st.markdown("### Member 1 – Academic Outcome Prediction (Regression Lab)")
+        st.markdown("### Student Performance Prediction (Regression Lab)")
         st.write(
             f"**Objective:** Predict `{m1['target']}` using {m1['feature_count']} admission and "
             "1st-semester features without future-data leakage."
@@ -47,7 +47,7 @@ def render_team_labs_page(models: dict, metrics: dict) -> None:
 
     with lab2:
         m2 = metrics["m2"]
-        st.markdown("### Member 2 – Student Outcome Classification (Classification Lab)")
+        st.markdown("### Student Dropout Risk Analysis (Classification Lab)")
         st.write(
             f"**Objective:** Classify `{m2['target']}` (`Dropout`, `Enrolled`, `Graduate`) using "
             "stratified 80/20 splitting and `class_weight='balanced'`."
@@ -70,7 +70,7 @@ def render_team_labs_page(models: dict, metrics: dict) -> None:
 
     with lab3:
         m3 = metrics["m3"]
-        st.markdown("### Member 3 – Student Profile Clustering (Clustering Lab)")
+        st.markdown("### Student Segmentation & Clustering (Clustering Lab)")
         st.write(
             f"**Objective:** Group {m3['total_students']} students into descriptive academic & "
             "engagement patterns using StandardScaler, K-Means (`K=2..8`), and 2D PCA (Target excluded)."
@@ -90,10 +90,10 @@ def render_team_labs_page(models: dict, metrics: dict) -> None:
         st.caption(f"Saved Model Artifact: `{MEMBER3_MODEL_PATH}`")
 
     with lab4:
-        st.markdown("### Member 4 – Application Development & Integration Lab")
+        st.markdown("### Interactive Dashboard & Student Support (Integration Lab)")
         st.write(
-            "**Objective:** Integrate the pre-trained Joblib pipelines from Members 1, 2, and 3 into "
-            "a unified, responsive Streamlit decision-support dashboard without retraining."
+            "**Objective:** Integrate the pre-trained Joblib pipelines into "
+            "a unified, responsive decision-support dashboard without retraining."
         )
         st.markdown(
             """

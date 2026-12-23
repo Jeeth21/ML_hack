@@ -9,7 +9,7 @@ from member4_dashboard.components.student_form import render_student_input_form
 
 def render_academic_prediction_page(models: dict, metrics: dict) -> None:
     """Render Member 1's regression prediction workflow."""
-    st.subheader("Academic Performance Prediction (Member 1 Model)")
+    st.subheader("Student Performance Prediction")
     st.caption(
         "Predicts a student's 2nd-semester grade (0–20 scale) using admission, demographic, "
         "and 1st-semester academic indicators."

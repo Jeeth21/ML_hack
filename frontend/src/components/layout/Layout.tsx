@@ -23,7 +23,7 @@ const NAV_ITEMS = [
   { to: "/clustering", label: "Student Clustering", icon: Network },
   { to: "/support", label: "Support & Simulator", icon: HeartHandshake },
   { to: "/performance", label: "Model Performance", icon: Activity },
-  { to: "/team", label: "Team Contributions", icon: Users },
+  { to: "/team", label: "Core Modules", icon: Users },
   { to: "/about", label: "About", icon: Info },
 ];
 

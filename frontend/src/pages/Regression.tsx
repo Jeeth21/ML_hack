@@ -28,10 +28,10 @@ export const Regression: React.FC = () => {
     <div className="space-y-6">
       <div>
         <h2 className="text-2xl font-bold text-navy-900">
-          Academic Performance Prediction (Member 1)
+          Student Performance Prediction
         </h2>
         <p className="text-sm text-slate-600">
-          Predicts 2nd-semester grade (0–20) using Member 1's saved regression pipeline.
+          Predicts 2nd-semester grade (0–20) using the saved early-warning regression pipeline.
         </p>
       </div>
 

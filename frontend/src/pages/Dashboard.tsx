@@ -189,19 +189,19 @@ export const Dashboard: React.FC = () => {
           {metrics && (
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
               <div className="rounded-lg border border-slate-200 p-3">
-                <div className="text-[11px] font-semibold text-slate-500">MEMBER 1 (REG)</div>
+                <div className="text-[11px] font-semibold text-slate-500">PERFORMANCE PREDICTION</div>
                 <div className="text-sm font-bold text-navy-900 mt-0.5">
                   {metrics.regression.selected_model}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-200 p-3">
-                <div className="text-[11px] font-semibold text-slate-500">MEMBER 2 (CLS)</div>
+                <div className="text-[11px] font-semibold text-slate-500">DROPOUT RISK ANALYSIS</div>
                 <div className="text-sm font-bold text-navy-900 mt-0.5">
                   {metrics.classification.selected_model}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-200 p-3">
-                <div className="text-[11px] font-semibold text-slate-500">MEMBER 3 (CLU)</div>
+                <div className="text-[11px] font-semibold text-slate-500">SEGMENTATION &amp; CLUSTERING</div>
                 <div className="text-sm font-bold text-navy-900 mt-0.5">
                   K-Means (K={metrics.clustering.selected_k})
                 </div>

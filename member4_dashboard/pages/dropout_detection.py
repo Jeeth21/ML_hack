@@ -10,7 +10,7 @@ from shared.preprocessing import get_dropout_risk_level
 
 def render_dropout_detection_page(models: dict, metrics: dict) -> None:
     """Render Member 2's early-warning dropout classification workflow."""
-    st.subheader("Dropout Detection & Early Warning (Member 2 Model)")
+    st.subheader("Student Dropout Risk Analysis")
     st.caption(
         "Estimates early-warning outcome probabilities (Dropout, Enrolled, Graduate) for supportive advisor review."
     )

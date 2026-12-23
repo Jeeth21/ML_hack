@@ -10,7 +10,7 @@ from shared.preprocessing import get_clustering_input
 
 def render_clustering_page(models: dict, metrics: dict) -> None:
     """Render Member 3's K-Means clustering, PCA map, and cluster profile insights."""
-    st.subheader("Student Profile Clustering (Member 3 Model)")
+    st.subheader("Student Segmentation & Clustering")
     st.caption(
         "Groups students into descriptive engagement patterns using K-Means and 2D PCA. "
         "These patterns describe current academic indicators, not permanent student identities."

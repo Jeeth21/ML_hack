@@ -59,7 +59,7 @@ export const Clustering: React.FC = () => {
     <div className="space-y-6">
       <div>
         <h2 className="text-2xl font-bold text-navy-900">
-          Student Profile Clustering (Member 3)
+          Student Segmentation &amp; Clustering
         </h2>
         <p className="text-sm text-slate-600">
           Unsupervised K-Means clustering (K=3) and 2D/3D PCA visualization from saved scaler, PCA, and KMeans models.

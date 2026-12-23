@@ -54,8 +54,8 @@ PAGES = [
     "Student Support Centre",
     "What-If Simulator",
     "Model Performance",
-    "Team Technical Contributions",
-    "About Our Team",
+    "Core Technical Modules",
+    "About ShikshaSetu",
 ]
 
 with st.sidebar:
@@ -87,7 +87,7 @@ elif selected_page == "What-If Simulator":
     render_what_if_simulator_page(models, metrics)
 elif selected_page == "Model Performance":
     render_model_performance_page(metrics)
-elif selected_page == "Team Technical Contributions":
+elif selected_page == "Core Technical Modules":
     render_team_labs_page(models, metrics)
-elif selected_page == "About Our Team":
+elif selected_page == "About ShikshaSetu":
     render_about_team_page()

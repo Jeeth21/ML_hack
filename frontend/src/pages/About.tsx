@@ -13,10 +13,11 @@ export const About: React.FC = () => {
       <div className="card space-y-3">
         <h3 className="font-bold text-navy-900">Architecture & Legacy Preservation</h3>
         <p className="text-sm text-slate-700 leading-relaxed">
-          ShikshaSetu has been upgraded to a modern{" "}
+          ShikshaSetu is built on a modern{" "}
           <strong>React + TypeScript + Three.js → FastAPI → Scikit-learn/Joblib</strong>{" "}
-          full-stack architecture while preserving all original four-member ML pipelines,
-          notebooks, evaluation reports, and the legacy Streamlit dashboard in{" "}
+          full-stack architecture integrating Student Performance Prediction, Student Dropout
+          Risk Analysis, Student Segmentation &amp; Clustering, and Interactive Dashboard &amp;
+          Student Support, while preserving the legacy Streamlit application in{" "}
           <code>member4_dashboard/app.py</code>.
         </p>
       </div>

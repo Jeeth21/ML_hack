@@ -55,10 +55,10 @@ export const Classification: React.FC = () => {
     <div className="space-y-6">
       <div>
         <h2 className="text-2xl font-bold text-navy-900">
-          Dropout Detection & Early Warning (Member 2)
+          Student Dropout Risk Analysis
         </h2>
         <p className="text-sm text-slate-600">
-          Uses Member 2's balanced classifier to estimate outcome probabilities for supportive advisor review.
+          Uses the balanced early-warning classifier to estimate outcome probabilities for supportive advisor review.
         </p>
       </div>
 
